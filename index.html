@@ -4,13 +4,14 @@
 
 <section id="tr" lang="tr">
 <h1>Head Dosya Yöneticisi – Gizlilik Politikası</h1>
-<p>Son güncelleme: 27 Kasım 2026<br>Geliştirici: KingRider Apps<br>İletişim: yusufaydemir.elk@gmail.com</p>
+<p>Son güncelleme: 29 Kasım 2026<br>Geliştirici: KingRider Apps<br>İletişim: yusufaydemir.elk@gmail.com</p>
 
 <h2>Genel</h2><p>Head Dosya Yöneticisi, cihazındaki dosyaları yönetmen için geliştirilmiş bir dosya yöneticisidir. Uygulama kişisel verilerini geliştiriciye veya üçüncü taraflara göndermez, satmaz ve paylaşmaz. Uygulamada reklam, analiz (analytics) veya izleme kütüphanesi yoktur. Uygulama kendi sunucusu olan bir hizmet değildir; geliştiricinin verilerine erişebileceği bir sunucu yoktur.</p>
 
 <h2>Cihazda tutulan bilgiler</h2><ul>
 <li>Ayarlar (tema, görünüm, favori klasörler vb.) yalnızca cihazında, uygulamanın özel alanında saklanır. Uygulama bulut yedeklemesine kapalıdır.</li>
-<li>Ağ bağlantısı (FTP, SMB, WebDAV) bilgilerini sen girersen cihazında saklanır ve yalnızca belirttiğin sunucuya bağlanmak için kullanılır.</li>
+<li>Ağ bağlantısı (FTP, FTPS, SFTP, SMB, WebDAV, HTTP) bilgilerini sen girersen cihazında saklanır ve yalnızca belirttiğin sunucuya bağlanmak için kullanılır. FTPS / HTTPS sunucularının sertifika parmak izi, sonraki bağlantılarda sunucunun değişmediğini denetlemek için yalnızca cihazında saklanır.</li>
+<li><b>Ağı tara:</b> Bu düğmeye bastığında uygulama, bağlı olduğun yerel ağdaki (aynı Wi-Fi / Ethernet) cihazlarda dosya paylaşım portlarını (SMB, FTP, SFTP, WebDAV, HTTP) yoklar ve Windows / NAS cihazların adını yerel ağ sorgusuyla öğrenir. Tarama yalnızca sen başlattığında yapılır, yerel ağın dışına çıkmaz; sonuçlar kaydedilmez ve hiçbir yere gönderilmez.</li>
 <li>Kasa özelliğindeki dosyalar parolanla şifrelenir (AES-256); dosya adları da şifrelidir. Şifreli dosyalar dahili depolamadaki gizli ".HeadFMVault" klasöründe durur; uygulamanın verilerini temizlemek ya da uygulamayı kaldırmak bu klasörü silmez. Parolayı unutursan dosyalar kurtarılamaz; parolayı geliştirici bilemez.</li>
 <li>Uygulama kilidi PIN'i ya da deseni cihazında yalnızca tek yönlü özet (hash) olarak saklanır.</li>
 <li>Çöp kutusu, son açılanlar, çalma geçmişi ve çökme kayıtları yalnızca cihazında tutulur ve otomatik olarak hiçbir yere gönderilmez.</li></ul>
@@ -27,7 +28,7 @@
 
 <h2>İzinler ve kullanım amaçları</h2><ul>
 <li><b>Tüm dosyalara erişim:</b> Dosya ve klasörleri listelemek, açmak, kopyalamak, taşımak, silmek ve arşivlemek için gerekir. Dosyalar cihazından dışarı gönderilmez.</li>
-<li><b>İnternet / ağ erişimi:</b> Yalnızca senin başlattığın FTP/SFTP/SMB/WebDAV, Dropbox, OneDrive ve Box bağlantıları ile yerel ağdaki "Wi-Fi ile aktar" özelliği içindir.</li>
+<li><b>İnternet / ağ erişimi:</b> Yalnızca senin başlattığın FTP/FTPS/SFTP/SMB/WebDAV/HTTP, Dropbox, OneDrive ve Box bağlantıları, yerel ağdaki "Wi-Fi ile aktar" özelliği ve senin başlattığın yerel ağ taraması içindir.</li>
 <li><b>Bildirimler ve ön plan hizmeti:</b> Müzik oynatıcı, Wi-Fi paylaşımı, dosya işlemleri ve USB bildirimleri için.</li>
 <li><b>Cihaz açılınca çalışma (RECEIVE_BOOT_COMPLETED):</b> Yalnızca "açılışta müziğe devam et" ayarını açarsan, cihaz açıldığında kaldığın parçadan devam etmek için kullanılır.</li>
 <li><b>Mikrofon:</b> Uygulama mikrofon izni istemez.</li>
@@ -47,13 +48,14 @@
 
 <section id="en" lang="en">
 <h1>Head File Manager – Privacy Policy</h1>
-<p>Last updated: November 27, 2026<br>Developer: KingRider Apps<br>Contact: yusufaydemir.elk@gmail.com</p>
+<p>Last updated: November 29, 2026<br>Developer: KingRider Apps<br>Contact: yusufaydemir.elk@gmail.com</p>
 
 <h2>Overview</h2><p>Head File Manager is a file manager for managing the files on your device. The app does not send, sell or share your personal data with the developer or any third party. It contains no advertising, analytics or tracking libraries. The app has no server of its own; there is no server where the developer could access your data.</p>
 
 <h2>Information stored on your device</h2><ul>
 <li>Settings (theme, layout, favourite folders, etc.) are stored only on your device, in the app's private storage. Cloud backup is disabled for the app.</li>
-<li>Network connection details (FTP, SMB, WebDAV) that you enter are stored on your device and used only to connect to the server you specify.</li>
+<li>Network connection details (FTP, FTPS, SFTP, SMB, WebDAV, HTTP) that you enter are stored on your device and used only to connect to the server you specify. The certificate fingerprint of FTPS / HTTPS servers is stored only on your device to check that the server has not changed on later connections.</li>
+<li><b>Scan network:</b> When you tap this button, the app probes file-sharing ports (SMB, FTP, SFTP, WebDAV, HTTP) on devices in the local network you are connected to (same Wi-Fi / Ethernet) and learns the names of Windows / NAS devices with a local network query. The scan only runs when you start it and never leaves your local network; results are not saved or sent anywhere.</li>
 <li>Files in the Vault are encrypted with your password (AES-256); file names are encrypted too. The encrypted files are kept in the hidden ".HeadFMVault" folder on internal storage; clearing the app's data or uninstalling the app does not delete this folder. If you forget the password the files cannot be recovered; the developer cannot know your password.</li>
 <li>The app-lock PIN or pattern is stored on your device only as a one-way hash.</li>
 <li>The trash, recently opened files, play history and crash logs are kept only on your device and are never sent anywhere automatically.</li></ul>
@@ -70,7 +72,7 @@
 
 <h2>Permissions and why they are used</h2><ul>
 <li><b>All files access:</b> Needed to list, open, copy, move, delete and archive files and folders. Your files are not sent off the device.</li>
-<li><b>Internet / network access:</b> Only for FTP/SFTP/SMB/WebDAV, Dropbox, OneDrive and Box connections that you start, and for the local-network "Wi-Fi transfer" feature.</li>
+<li><b>Internet / network access:</b> Only for FTP/FTPS/SFTP/SMB/WebDAV/HTTP, Dropbox, OneDrive and Box connections that you start, the local-network "Wi-Fi transfer" feature and the local network scan that you start.</li>
 <li><b>Notifications and foreground service:</b> For the music player, Wi-Fi transfer, file operations and USB notifications.</li>
 <li><b>Run at startup (RECEIVE_BOOT_COMPLETED):</b> Used only if you turn on "resume music at startup", to continue from where you left off when the device starts.</li>
 <li><b>Microphone:</b> The app does not request microphone permission.</li>
